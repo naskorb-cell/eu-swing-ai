@@ -515,6 +515,12 @@
       "symbol": "ABBV",
       "added": "2026-11-29",
       "price": 291.88
+    },
+    {
+      "name": "QDVG (iShares S&P 500 Health Care Sector (Acc))",
+      "symbol": "QDVG.DE",
+      "added": "2026-11-29",
+      "price": 13.604
     }
   ]
 }
