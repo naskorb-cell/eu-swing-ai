@@ -509,6 +509,12 @@
       "symbol": "VTRS",
       "added": "2026-11-29",
       "price": 20.2
+    },
+    {
+      "name": "4AB (AbbVie)",
+      "symbol": "ABBV",
+      "added": "2026-11-29",
+      "price": 291.88
     }
   ]
 }
