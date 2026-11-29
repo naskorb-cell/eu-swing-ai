@@ -503,6 +503,12 @@
       "symbol": "SREN.SW",
       "added": "2026-11-09",
       "price": 150.25
+    },
+    {
+      "name": "VIA (Viatris)",
+      "symbol": "VTRS",
+      "added": "2026-11-29",
+      "price": 20.2
     }
   ]
 }
