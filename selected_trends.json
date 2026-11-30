@@ -521,6 +521,12 @@
       "symbol": "QDVG.DE",
       "added": "2026-11-29",
       "price": 13.604
+    },
+    {
+      "name": "HEAL (iShares Healthcare Innovation (Acc))",
+      "symbol": "HEAL.MI",
+      "added": "2026-11-30",
+      "price": 10.284
     }
   ]
 }
