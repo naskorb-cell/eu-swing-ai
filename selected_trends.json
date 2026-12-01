@@ -539,6 +539,12 @@
       "symbol": "LYPE.DE",
       "added": "2026-12-01",
       "price": 595.8
+    },
+    {
+      "name": "XDWH (Xtrackers MSCI World Health Care (Acc))",
+      "symbol": "XDWH.DE",
+      "added": "2026-12-01",
+      "price": 61.78
     }
   ]
 }
