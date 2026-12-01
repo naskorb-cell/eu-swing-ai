@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-30 12:59:17",
-  "total": 6077,
+  "fetched_at": "2026-12-01 20:29:44",
+  "total": 6083,
   "instruments": [
     {
       "ticker": "ZGYd_EQ",
@@ -208,6 +208,19 @@
       "maxOpenQuantity": 6633.0,
       "extendedHours": false,
       "addedOn": "2018-07-12T07:10:01.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "MWDDd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000K8VMPE9",
+      "currencyCode": "EUR",
+      "name": "Invesco MSCI World (Dist)",
+      "shortName": "MWDD",
+      "maxOpenQuantity": 1211857.0,
+      "extendedHours": false,
+      "addedOn": "2026-11-30T17:46:14.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -2627,6 +2640,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-16T18:15:09.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "LMGEd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000GT6BRH3",
+      "currencyCode": "EUR",
+      "name": "L&G Global Equity (Dist)",
+      "shortName": "LMGE",
+      "maxOpenQuantity": 599018.0,
+      "extendedHours": false,
+      "addedOn": "2026-11-30T17:46:16.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "BERMIBm_EQ",
@@ -6807,7 +6833,7 @@
       "workingScheduleId": 166,
       "isin": "IE000V0GDVU7",
       "currencyCode": "EUR",
-      "name": "Xtrackers MSCI Global SDG 11 Sustainable Cities (Acc)",
+      "name": "Xtrackers MSCI Advanced Robotics and Humanoid (Acc)",
       "shortName": "XG11",
       "maxOpenQuantity": 130384.0,
       "extendedHours": false,
@@ -15361,7 +15387,7 @@
       "workingScheduleId": 166,
       "isin": "DE000A0Q4RZ9",
       "currencyCode": "EUR",
-      "name": "iShares eb.rexx Government Germany 0-1yr DE (Dist)",
+      "name": "iShares Germany Govt Bond 0-1yr DE (Dist)",
       "shortName": "EBMMEX",
       "maxOpenQuantity": 55521.0,
       "extendedHours": false,
@@ -24474,7 +24500,7 @@
       "workingScheduleId": 166,
       "isin": "DE0006289465",
       "currencyCode": "EUR",
-      "name": "iShares eb.rexx Government Germany DE (Dist)",
+      "name": "iShares Germany Govt Bond DE (Dist)",
       "shortName": "RXRGEX",
       "maxOpenQuantity": 34412.0,
       "extendedHours": false,
@@ -26354,6 +26380,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "ASPTd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000RUMHLK6",
+      "currencyCode": "EUR",
+      "name": "Amundi Global Space Technologies (Acc)",
+      "shortName": "ASPT",
+      "maxOpenQuantity": 1477105.0,
+      "extendedHours": false,
+      "addedOn": "2026-11-30T17:46:13.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "VUDPd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -27035,7 +27074,7 @@
       "workingScheduleId": 166,
       "isin": "IE000Y6ZXZ48",
       "currencyCode": "EUR",
-      "name": "Xtrackers MSCI Global Circular Economy (Acc)",
+      "name": "Xtrackers Global Technology (Acc)",
       "shortName": "XG12",
       "maxOpenQuantity": 123768.0,
       "extendedHours": false,
@@ -30303,6 +30342,19 @@
       "maxOpenQuantity": 11.0,
       "extendedHours": false,
       "addedOn": "2021-03-26T13:19:01.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "CSMHd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000TS4B6Y3",
+      "currencyCode": "EUR",
+      "name": "VanEck China Semiconductor (Acc)",
+      "shortName": "CSMH",
+      "maxOpenQuantity": 340553.0,
+      "extendedHours": false,
+      "addedOn": "2026-11-30T17:46:17.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -34250,7 +34302,7 @@
       "workingScheduleId": 166,
       "isin": "IE0000ZVYDH0",
       "currencyCode": "EUR",
-      "name": "Amundi MSCI ACWI SRI Climate Paris Aligned DR (Acc)",
+      "name": "Amundi MSCI ACWI Screened (Acc)",
       "shortName": "WELA",
       "maxOpenQuantity": 310870.0,
       "extendedHours": false,
@@ -38137,7 +38189,7 @@
       "workingScheduleId": 166,
       "isin": "DE000A0D8Q31",
       "currencyCode": "EUR",
-      "name": "iShares eb.rexx Government Germany 10.5+yr DE (Dist)",
+      "name": "iShares Germany Govt Bond 10+yr DE (Dist)",
       "shortName": "RXPXEX",
       "maxOpenQuantity": 37544.0,
       "extendedHours": false,
@@ -38338,6 +38390,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-22T17:59:47.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "FM30p_EQ",
+      "type": "ETF",
+      "workingScheduleId": 162,
+      "isin": "LU3120976132",
+      "currencyCode": "EUR",
+      "name": "Amundi Fixed Maturity 2030 Government Euro Broad (Acc)",
+      "shortName": "FM30",
+      "maxOpenQuantity": 503474.0,
+      "extendedHours": false,
+      "addedOn": "2026-11-30T17:46:17.000+02:00",
+      "exchangeName": "Euronext Paris"
     },
     {
       "ticker": "FP3d_EQ",
@@ -39970,7 +40035,7 @@
       "workingScheduleId": 166,
       "isin": "DE0006289481",
       "currencyCode": "EUR",
-      "name": "iShares eb.rexx Government Germany 2.5-5.5yr DE (Dist)",
+      "name": "iShares Germany Govt Bond 3-5yr DE (Dist)",
       "shortName": "RXP2EX",
       "maxOpenQuantity": 45446.0,
       "extendedHours": false,
@@ -54746,6 +54811,19 @@
       "exchangeName": "Gettex"
     },
     {
+      "ticker": "MAETd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000BS31R00",
+      "currencyCode": "EUR",
+      "name": "Man Active Trend Enhanced (Acc)",
+      "shortName": "MAET",
+      "maxOpenQuantity": 219298.0,
+      "extendedHours": false,
+      "addedOn": "2026-11-30T17:46:13.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "PSH0d_EQ",
       "type": "STOCK",
       "workingScheduleId": 54,
@@ -62694,7 +62772,7 @@
       "workingScheduleId": 166,
       "isin": "DE0006289473",
       "currencyCode": "EUR",
-      "name": "iShares eb.rexx Government Germany 1.5-2.5yr DE (Dist)",
+      "name": "iShares Germany Govt Bond 1-3yr DE (Dist)",
       "shortName": "RXP1EX",
       "maxOpenQuantity": 52998.0,
       "extendedHours": false,
@@ -73640,7 +73718,7 @@
       "workingScheduleId": 166,
       "isin": "DE0006289499",
       "currencyCode": "EUR",
-      "name": "iShares eb.rexx Government Germany 5.5-10.5 DE (Dist)",
+      "name": "iShares Germany Govt Bond 5-10yr DE (Dist)",
       "shortName": "RXP5EX",
       "maxOpenQuantity": 36660.0,
       "extendedHours": false,
