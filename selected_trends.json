@@ -533,6 +533,12 @@
       "symbol": "V",
       "added": "2026-12-01",
       "price": 425.26
+    },
+    {
+      "name": "LYPE (Amundi MSCI World Health Care (Acc))",
+      "symbol": "LYPE.DE",
+      "added": "2026-12-01",
+      "price": 595.8
     }
   ]
 }
