@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-04 03:56:28",
-  "total": 6084,
+  "fetched_at": "2026-12-05 11:31:44",
+  "total": 6087,
   "instruments": [
     {
       "ticker": "ZGYd_EQ",
@@ -3201,6 +3201,19 @@
       "exchangeName": "Gettex"
     },
     {
+      "ticker": "LAESp_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 76,
+      "isin": "VGG794831062",
+      "currencyCode": "EUR",
+      "name": "SEALSQ",
+      "shortName": "LAES",
+      "maxOpenQuantity": 131752.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-04T13:18:53.000+02:00",
+      "exchangeName": "Euronext Paris"
+    },
+    {
       "ticker": "EEAXd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -5876,6 +5889,19 @@
       "maxOpenQuantity": 122943.0,
       "extendedHours": false,
       "addedOn": "2026-01-14T18:48:36.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "QPEUd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000ZEOCR03",
+      "currencyCode": "EUR",
+      "name": "State Street SPDR S&P Europe Quality Aristocrats (Acc)",
+      "shortName": "QPEU",
+      "maxOpenQuantity": 444523.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-04T13:18:54.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -62631,7 +62657,7 @@
       "currencyCode": "EUR",
       "name": "hGears",
       "shortName": "HGEA",
-      "maxOpenQuantity": 2579.0,
+      "maxOpenQuantity": 1344.0,
       "extendedHours": false,
       "addedOn": "2026-04-15T11:42:17.000+03:00",
       "exchangeName": "Deutsche Börse Xetra"
@@ -77714,6 +77740,19 @@
       "maxOpenQuantity": 40419.0,
       "extendedHours": false,
       "addedOn": "2025-08-01T15:24:27.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "GDSFd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000KBUL630",
+      "currencyCode": "EUR",
+      "name": "State Street Global Dividend Spotlight Active Equity (Acc)",
+      "shortName": "GDSF",
+      "maxOpenQuantity": 511404.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-04T13:18:53.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
