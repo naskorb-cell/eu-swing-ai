@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 12:44:37",
+  "fetched_at": "2026-12-08 13:58:03",
   "total": 6087,
   "instruments": [
     {
@@ -49301,7 +49301,7 @@
     {
       "ticker": "KCOd_EQ",
       "type": "STOCK",
-      "workingScheduleId": 172,
+      "workingScheduleId": 125,
       "isin": "DE000KC01000",
       "currencyCode": "EUR",
       "name": "Kloeckner & Co",
@@ -49309,7 +49309,7 @@
       "maxOpenQuantity": 2616.0,
       "extendedHours": false,
       "addedOn": "2018-07-12T07:10:03.000+03:00",
-      "exchangeName": "Gettex"
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "CEB0d_EQ",
