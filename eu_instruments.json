@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13 17:04:00",
-  "total": 6091,
+  "fetched_at": "2026-12-14 18:37:08",
+  "total": 6094,
   "instruments": [
     {
       "ticker": "ZGYd_EQ",
@@ -29175,6 +29175,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "ES50d_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000LXEN6X4",
+      "currencyCode": "EUR",
+      "name": "iShares EURO STOXX 50 ESG (Acc)",
+      "shortName": "ES50",
+      "maxOpenQuantity": 611995.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-14T15:53:02.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "UIMZd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -40953,6 +40966,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "UEEAd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE00BMZ17W23",
+      "currencyCode": "EUR",
+      "name": "iShares MSCI World SRI EUR Hedged (Dist)",
+      "shortName": "UEEA",
+      "maxOpenQuantity": 623597.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-14T15:53:02.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "XNASd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -46268,6 +46294,19 @@
       "extendedHours": false,
       "addedOn": "2025-01-24T14:51:10.000+02:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "SECAd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE00BLDGH553",
+      "currencyCode": "EUR",
+      "name": "iShares Euro Govt Bond Climate (Acc)",
+      "shortName": "SECA",
+      "maxOpenQuantity": 1144269.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-14T15:53:01.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "0XDd_EQ",
@@ -68450,7 +68489,7 @@
     {
       "ticker": "ESOLd_EQ",
       "type": "ETF",
-      "workingScheduleId": 166,
+      "workingScheduleId": 172,
       "isin": "DE000A3GVKZ1",
       "currencyCode": "EUR",
       "name": "Bitwise Physical Solana",
@@ -68458,7 +68497,7 @@
       "maxOpenQuantity": 635187.0,
       "extendedHours": false,
       "addedOn": "2022-02-21T11:50:39.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
+      "exchangeName": "Gettex"
     },
     {
       "ticker": "H415d_EQ",
