@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-16 13:58:47",
-  "total": 6097,
+  "fetched_at": "2026-12-17 09:18:52",
+  "total": 6130,
   "instruments": [
     {
       "ticker": "ZGYd_EQ",
@@ -1121,19 +1121,6 @@
       "exchangeName": "Wiener Börse"
     },
     {
-      "ticker": "XWSCd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "IE000I9HGDZ3",
-      "currencyCode": "EUR",
-      "name": "Xtrackers MSCI World Screened (Acc)",
-      "shortName": "XWSC",
-      "maxOpenQuantity": 468484.0,
-      "extendedHours": false,
-      "addedOn": "2026-01-14T18:48:47.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "QSPAd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -1144,6 +1131,19 @@
       "maxOpenQuantity": 865151.0,
       "extendedHours": false,
       "addedOn": "2025-12-10T18:59:57.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "XWSCd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000I9HGDZ3",
+      "currencyCode": "EUR",
+      "name": "Xtrackers MSCI World Screened (Acc)",
+      "shortName": "XWSC",
+      "maxOpenQuantity": 468484.0,
+      "extendedHours": false,
+      "addedOn": "2026-01-14T18:48:47.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -2068,6 +2068,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-21T19:08:03.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "MSMWd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000M404MN7",
+      "currencyCode": "EUR",
+      "name": "Morgan Stanley Multipolar World (Acc)",
+      "shortName": "MSMW",
+      "maxOpenQuantity": 580181.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:16.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "VNGD80m_EQ",
@@ -5034,6 +5047,19 @@
       "exchangeName": "Wiener Börse"
     },
     {
+      "ticker": "AELEd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE0004LE6CM5",
+      "currencyCode": "EUR",
+      "name": "Amundi Global Electrification Infrastructure (Acc)",
+      "shortName": "AELE",
+      "maxOpenQuantity": 1185677.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:00.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "SVLYd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -5369,6 +5395,19 @@
       "maxOpenQuantity": 355742.0,
       "extendedHours": false,
       "addedOn": "2026-01-14T18:48:35.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "COBMd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3373440034",
+      "currencyCode": "EUR",
+      "name": "Cobas Multicaps Value (Acc)",
+      "shortName": "COBM",
+      "maxOpenQuantity": 47925.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:03.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -6085,6 +6124,19 @@
       "extendedHours": false,
       "addedOn": "2024-05-06T11:34:54.000+03:00",
       "exchangeName": "Borsa Italiana"
+    },
+    {
+      "ticker": "UE24a_EQ",
+      "type": "ETF",
+      "workingScheduleId": 164,
+      "isin": "LU1169825954",
+      "currencyCode": "EUR",
+      "name": "UBS MSCI Singapore (Dist)",
+      "shortName": "UE24",
+      "maxOpenQuantity": 230734.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:18.000+02:00",
+      "exchangeName": "Euronext Amsterdam"
     },
     {
       "ticker": "VJCd_EQ",
@@ -6994,6 +7046,19 @@
       "maxOpenQuantity": 14592.0,
       "extendedHours": false,
       "addedOn": "2018-07-12T07:10:03.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "MKITd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000HIVDLU1",
+      "currencyCode": "EUR",
+      "name": "Morgan Stanley AI & Tech Diffusion (Acc)",
+      "shortName": "MKIT",
+      "maxOpenQuantity": 554939.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:14.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -8622,6 +8687,19 @@
       "exchangeName": "Borsa Italiana"
     },
     {
+      "ticker": "SANTm_EQ",
+      "type": "ETF",
+      "workingScheduleId": 75,
+      "isin": "XS3577638193",
+      "currencyCode": "EUR",
+      "name": "Leverage Shares -3x Short Anthropic (Acc)",
+      "shortName": "SANT",
+      "maxOpenQuantity": 1148369.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:12.000+02:00",
+      "exchangeName": "Borsa Italiana"
+    },
+    {
       "ticker": "EDP_PT_EQ",
       "type": "STOCK",
       "workingScheduleId": 135,
@@ -9363,19 +9441,6 @@
       "exchangeName": "Gettex"
     },
     {
-      "ticker": "TGE1d_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 172,
-      "isin": "CH0276837694",
-      "currencyCode": "EUR",
-      "name": "Mobilezone Holding",
-      "shortName": "TGE1",
-      "maxOpenQuantity": 49.0,
-      "extendedHours": false,
-      "addedOn": "2026-09-23T17:42:11.000+03:00",
-      "exchangeName": "Gettex"
-    },
-    {
       "ticker": "LEGd_EQ",
       "type": "STOCK",
       "workingScheduleId": 54,
@@ -9387,6 +9452,19 @@
       "extendedHours": false,
       "addedOn": "2018-07-12T07:10:03.000+03:00",
       "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "TGE1d_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 172,
+      "isin": "CH0276837694",
+      "currencyCode": "EUR",
+      "name": "Mobilezone Holding",
+      "shortName": "TGE1",
+      "maxOpenQuantity": 49.0,
+      "extendedHours": false,
+      "addedOn": "2026-09-23T17:42:11.000+03:00",
+      "exchangeName": "Gettex"
     },
     {
       "ticker": "ALHFp_EQ",
@@ -9714,19 +9792,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "LIGHTa_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 57,
-      "isin": "NL0011821392",
-      "currencyCode": "EUR",
-      "name": "Signify",
-      "shortName": "LIGHT",
-      "maxOpenQuantity": 38111.0,
-      "extendedHours": false,
-      "addedOn": "2018-07-12T07:10:22.000+03:00",
-      "exchangeName": "Euronext Amsterdam"
-    },
-    {
       "ticker": "TDVXd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -9738,6 +9803,19 @@
       "extendedHours": false,
       "addedOn": "2026-06-16T16:41:03.000+03:00",
       "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "LIGHTa_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 57,
+      "isin": "NL0011821392",
+      "currencyCode": "EUR",
+      "name": "Signify",
+      "shortName": "LIGHT",
+      "maxOpenQuantity": 38111.0,
+      "extendedHours": false,
+      "addedOn": "2018-07-12T07:10:22.000+03:00",
+      "exchangeName": "Euronext Amsterdam"
     },
     {
       "ticker": "CSYUd_EQ",
@@ -9896,19 +9974,6 @@
       "exchangeName": "Euronext Paris"
     },
     {
-      "ticker": "ALENOp_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 76,
-      "isin": "FR0014004974",
-      "currencyCode": "EUR",
-      "name": "Enogia",
-      "shortName": "ALENO",
-      "maxOpenQuantity": 364.0,
-      "extendedHours": false,
-      "addedOn": "2021-07-14T18:21:33.000+03:00",
-      "exchangeName": "Euronext Paris"
-    },
-    {
       "ticker": "FCP_PT_EQ",
       "type": "STOCK",
       "workingScheduleId": 135,
@@ -9920,6 +9985,19 @@
       "extendedHours": false,
       "addedOn": "2026-04-15T11:42:09.000+03:00",
       "exchangeName": "Euronext Lisbon"
+    },
+    {
+      "ticker": "ALENOp_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 76,
+      "isin": "FR0014004974",
+      "currencyCode": "EUR",
+      "name": "Enogia",
+      "shortName": "ALENO",
+      "maxOpenQuantity": 364.0,
+      "extendedHours": false,
+      "addedOn": "2021-07-14T18:21:33.000+03:00",
+      "exchangeName": "Euronext Paris"
     },
     {
       "ticker": "O7Fd_EQ",
@@ -10328,7 +10406,7 @@
       "ticker": "SYYd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
-      "isin": "US8718291078",
+      "isin": "US87184T1016",
       "currencyCode": "EUR",
       "name": "Sysco",
       "shortName": "SYY",
@@ -13965,6 +14043,19 @@
       "exchangeName": "Gettex"
     },
     {
+      "ticker": "CLODd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000U7LIXH5",
+      "currencyCode": "EUR",
+      "name": "Invesco EUR AAA CLO (Dist)",
+      "shortName": "CLOD",
+      "maxOpenQuantity": 249352.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:10.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "8PSBd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -16227,19 +16318,6 @@
       "exchangeName": "Gettex"
     },
     {
-      "ticker": "RCOp_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 76,
-      "isin": "FR0000130395",
-      "currencyCode": "EUR",
-      "name": "Remy Cointreau",
-      "shortName": "RCO",
-      "maxOpenQuantity": 2649.0,
-      "extendedHours": false,
-      "addedOn": "2020-10-08T15:18:26.000+03:00",
-      "exchangeName": "Euronext Paris"
-    },
-    {
       "ticker": "3SXd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -16251,6 +16329,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-21T19:07:28.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "RCOp_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 76,
+      "isin": "FR0000130395",
+      "currencyCode": "EUR",
+      "name": "Remy Cointreau",
+      "shortName": "RCO",
+      "maxOpenQuantity": 2649.0,
+      "extendedHours": false,
+      "addedOn": "2020-10-08T15:18:26.000+03:00",
+      "exchangeName": "Euronext Paris"
     },
     {
       "ticker": "ONWD_BE_EQ",
@@ -16394,6 +16485,19 @@
       "extendedHours": false,
       "addedOn": "2021-12-30T15:15:55.000+02:00",
       "exchangeName": "Borsa Italiana"
+    },
+    {
+      "ticker": "XNA1d_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000XC52910",
+      "currencyCode": "EUR",
+      "name": "Xtrackers NASDAQ 100 (Dist)",
+      "shortName": "XNA1",
+      "maxOpenQuantity": 669613.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:20.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "G9Yd_EQ",
@@ -19646,6 +19750,19 @@
       "exchangeName": "Gettex"
     },
     {
+      "ticker": "EBCAd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000N66MWZ0",
+      "currencyCode": "EUR",
+      "name": "iShares EUR Investment Grade Corp Bond Active (Acc)",
+      "shortName": "EBCA",
+      "maxOpenQuantity": 984407.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:11.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "5MVWd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -21425,6 +21542,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-22T17:59:39.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "FGLYd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000R0M7C70",
+      "currencyCode": "EUR",
+      "name": "Fidelity Global Equity Enhanced Yield (Dist)",
+      "shortName": "FGLY",
+      "maxOpenQuantity": 1154201.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:04.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "CWEp_EQ",
@@ -28330,6 +28460,19 @@
       "exchangeName": "Gettex"
     },
     {
+      "ticker": "URTYd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3343239359",
+      "currencyCode": "EUR",
+      "name": "IncomeShares MSCI World URTH Options (Dist)",
+      "shortName": "URTY",
+      "maxOpenQuantity": 569249.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:09.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "DODd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -29838,19 +29981,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "EUFGd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "IE00078SFIQ6",
-      "currencyCode": "EUR",
-      "name": "iShares Europe Foreign Focus (Acc)",
-      "shortName": "EUFG",
-      "maxOpenQuantity": 1023123.0,
-      "extendedHours": false,
-      "addedOn": "2026-05-05T13:09:08.000+03:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "C8MQd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -29862,6 +29992,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-23T17:42:18.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "EUFGd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE00078SFIQ6",
+      "currencyCode": "EUR",
+      "name": "iShares Europe Foreign Focus (Acc)",
+      "shortName": "EUFG",
+      "maxOpenQuantity": 1023123.0,
+      "extendedHours": false,
+      "addedOn": "2026-05-05T13:09:08.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "RY6d_EQ",
@@ -30787,19 +30930,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "COMB_BE_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 72,
-      "isin": "BE0003592038",
-      "currencyCode": "EUR",
-      "name": "Cie du Bois Sauvage",
-      "shortName": "COMB",
-      "maxOpenQuantity": 32.0,
-      "extendedHours": false,
-      "addedOn": "2021-05-24T13:04:30.000+03:00",
-      "exchangeName": "Euronext Brussels"
-    },
-    {
       "ticker": "AKNd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -30811,6 +30941,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-23T17:42:16.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "COMB_BE_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 72,
+      "isin": "BE0003592038",
+      "currencyCode": "EUR",
+      "name": "Cie du Bois Sauvage",
+      "shortName": "COMB",
+      "maxOpenQuantity": 32.0,
+      "extendedHours": false,
+      "addedOn": "2021-05-24T13:04:30.000+03:00",
+      "exchangeName": "Euronext Brussels"
     },
     {
       "ticker": "SLM3a_EQ",
@@ -30878,19 +31021,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "9SG0d_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 172,
-      "isin": "AU0000364754",
-      "currencyCode": "EUR",
-      "name": "SGH",
-      "shortName": "9SG0",
-      "maxOpenQuantity": 29.0,
-      "extendedHours": false,
-      "addedOn": "2026-09-23T17:42:36.000+03:00",
-      "exchangeName": "Gettex"
-    },
-    {
       "ticker": "213d_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -30901,6 +31031,19 @@
       "maxOpenQuantity": 2579.0,
       "extendedHours": false,
       "addedOn": "2026-09-22T17:59:31.000+03:00",
+      "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "9SG0d_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 172,
+      "isin": "AU0000364754",
+      "currencyCode": "EUR",
+      "name": "SGH",
+      "shortName": "9SG0",
+      "maxOpenQuantity": 29.0,
+      "extendedHours": false,
+      "addedOn": "2026-09-23T17:42:36.000+03:00",
       "exchangeName": "Gettex"
     },
     {
@@ -30953,6 +31096,19 @@
       "maxOpenQuantity": 133627.0,
       "extendedHours": false,
       "addedOn": "2022-01-04T11:14:14.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "BOTSd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000TMA3NX9",
+      "currencyCode": "EUR",
+      "name": "HSBC MSCI CHINA ROBOTICS (Acc)",
+      "shortName": "BOTS",
+      "maxOpenQuantity": 1027327.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:06.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -31109,6 +31265,19 @@
       "maxOpenQuantity": 27566.0,
       "extendedHours": false,
       "addedOn": "2025-08-06T16:50:40.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "GQWXd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE0004VOU3Y2",
+      "currencyCode": "EUR",
+      "name": "Goldman Sachs Alpha Enhanced World ex USA Equity Active (Acc)",
+      "shortName": "GQWX",
+      "maxOpenQuantity": 580923.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:05.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -31411,6 +31580,19 @@
       "exchangeName": "Bolsa de Madrid"
     },
     {
+      "ticker": "M9SVd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "LU1750178011",
+      "currencyCode": "EUR",
+      "name": "Market Access STOXX China A Minimum Variance Index (Acc)",
+      "shortName": "M9SV",
+      "maxOpenQuantity": 32778.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:13.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "7S8d_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -31645,19 +31827,6 @@
       "exchangeName": "Gettex"
     },
     {
-      "ticker": "IS3Rd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "IE00BP3QZ825",
-      "currencyCode": "EUR",
-      "name": "iShares Edge MSCI World Momentum Factor (Acc)",
-      "shortName": "IS3R",
-      "maxOpenQuantity": 47637.0,
-      "extendedHours": false,
-      "addedOn": "2021-04-05T20:24:16.000+03:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "3LPAp_EQ",
       "type": "ETF",
       "workingScheduleId": 75,
@@ -31669,6 +31838,19 @@
       "extendedHours": false,
       "addedOn": "2021-09-07T16:27:01.000+03:00",
       "exchangeName": "Borsa Italiana"
+    },
+    {
+      "ticker": "IS3Rd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE00BP3QZ825",
+      "currencyCode": "EUR",
+      "name": "iShares Edge MSCI World Momentum Factor (Acc)",
+      "shortName": "IS3R",
+      "maxOpenQuantity": 47637.0,
+      "extendedHours": false,
+      "addedOn": "2021-04-05T20:24:16.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "XCJDd_EQ",
@@ -34154,19 +34336,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "M0LYd_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 172,
-      "isin": "CA3953251038",
-      "currencyCode": "EUR",
-      "name": "Greenland Resources",
-      "shortName": "M0LY",
-      "maxOpenQuantity": 624.0,
-      "extendedHours": false,
-      "addedOn": "2026-09-21T19:07:48.000+03:00",
-      "exchangeName": "Gettex"
-    },
-    {
       "ticker": "UHRNd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -34177,6 +34346,19 @@
       "maxOpenQuantity": 18.0,
       "extendedHours": false,
       "addedOn": "2026-09-18T18:42:59.000+03:00",
+      "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "M0LYd_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 172,
+      "isin": "CA3953251038",
+      "currencyCode": "EUR",
+      "name": "Greenland Resources",
+      "shortName": "M0LY",
+      "maxOpenQuantity": 624.0,
+      "extendedHours": false,
+      "addedOn": "2026-09-21T19:07:48.000+03:00",
       "exchangeName": "Gettex"
     },
     {
@@ -35376,6 +35558,19 @@
       "exchangeName": "Gettex"
     },
     {
+      "ticker": "VNQYd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3583399053",
+      "currencyCode": "EUR",
+      "name": "IncomeShares Vanguard Real Estate VNQ Options (Dist)",
+      "shortName": "VNQY",
+      "maxOpenQuantity": 543390.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:10.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "DRVEm_EQ",
       "type": "ETF",
       "workingScheduleId": 75,
@@ -35633,6 +35828,19 @@
       "maxOpenQuantity": 58985.0,
       "extendedHours": false,
       "addedOn": "2025-08-06T16:50:45.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "MOALd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3373438483",
+      "currencyCode": "EUR",
+      "name": "MONETARIO (Acc)",
+      "shortName": "MOAL",
+      "maxOpenQuantity": 4971662.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:14.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -36156,6 +36364,19 @@
       "exchangeName": "Borsa Italiana"
     },
     {
+      "ticker": "YSHDd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3337234333",
+      "currencyCode": "EUR",
+      "name": "IncomeShares US Dividend Leaders SCHD Options (Dist)",
+      "shortName": "YSHD",
+      "maxOpenQuantity": 575043.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:09.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "TLLBd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -36479,6 +36700,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-23T17:42:22.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "MSLPd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000R6NWCI1",
+      "currencyCode": "EUR",
+      "name": "Morgan Stanley Europe Top Picks (Acc)",
+      "shortName": "MSLP",
+      "maxOpenQuantity": 511928.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:15.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "XDPEd_EQ",
@@ -38496,19 +38730,6 @@
       "exchangeName": "Bolsa de Madrid"
     },
     {
-      "ticker": "DEZd_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 54,
-      "isin": "DE0006305006",
-      "currencyCode": "EUR",
-      "name": "Deutz",
-      "shortName": "DEZ",
-      "maxOpenQuantity": 42942.0,
-      "extendedHours": false,
-      "addedOn": "2018-07-12T07:10:02.000+03:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "ASWAd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -38519,6 +38740,19 @@
       "maxOpenQuantity": 418293.0,
       "extendedHours": false,
       "addedOn": "2023-08-18T09:50:35.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "DEZd_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 54,
+      "isin": "DE0006305006",
+      "currencyCode": "EUR",
+      "name": "Deutz",
+      "shortName": "DEZ",
+      "maxOpenQuantity": 42942.0,
+      "extendedHours": false,
+      "addedOn": "2018-07-12T07:10:02.000+03:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -39588,19 +39822,6 @@
       "exchangeName": "Gettex"
     },
     {
-      "ticker": "M3Vd1_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 54,
-      "isin": "DE000A0LBFE4",
-      "currencyCode": "EUR",
-      "name": "MeVis Medical Solutions",
-      "shortName": "M3V",
-      "maxOpenQuantity": 29.0,
-      "extendedHours": false,
-      "addedOn": "2026-04-15T11:41:44.000+03:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "RENWm_EQ",
       "type": "ETF",
       "workingScheduleId": 75,
@@ -39612,6 +39833,19 @@
       "extendedHours": false,
       "addedOn": "2022-01-13T18:51:57.000+02:00",
       "exchangeName": "Borsa Italiana"
+    },
+    {
+      "ticker": "M3Vd1_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 54,
+      "isin": "DE000A0LBFE4",
+      "currencyCode": "EUR",
+      "name": "MeVis Medical Solutions",
+      "shortName": "M3V",
+      "maxOpenQuantity": 29.0,
+      "extendedHours": false,
+      "addedOn": "2026-04-15T11:41:44.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "PCZd_EQ",
@@ -41291,6 +41525,19 @@
       "exchangeName": "Gettex"
     },
     {
+      "ticker": "XTAXd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000X4A4GV2",
+      "currencyCode": "EUR",
+      "name": "Xtrackers Global Equity Top Active (Acc)",
+      "shortName": "XTAX",
+      "maxOpenQuantity": 166694.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:19.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "0EFd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -42773,6 +43020,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "YALMd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3583399210",
+      "currencyCode": "EUR",
+      "name": "IncomeShares MLP & Energy Infrastructure AMLP Options (Dist)",
+      "shortName": "YALM",
+      "maxOpenQuantity": 548667.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:08.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "3PY3d_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -43761,6 +44021,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "MMAXd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000AEM1K78",
+      "currencyCode": "EUR",
+      "name": "M&G Global Maxima Equity (Acc)",
+      "shortName": "MMAX",
+      "maxOpenQuantity": 474293.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:13.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "HUKId_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -43810,6 +44083,19 @@
       "maxOpenQuantity": 338869.0,
       "extendedHours": false,
       "addedOn": "2025-08-06T15:49:01.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "ACIEd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000PGO3MB3",
+      "currencyCode": "EUR",
+      "name": "Franklin MSCI All Country IMI (Acc)",
+      "shortName": "ACIE",
+      "maxOpenQuantity": 546150.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:05.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -47362,6 +47648,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "PSDNd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3373414203",
+      "currencyCode": "EUR",
+      "name": "Posidonia 21 (Acc)",
+      "shortName": "PSDN",
+      "maxOpenQuantity": 56478.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:16.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "XEC1d_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -47544,19 +47843,6 @@
       "exchangeName": "Gettex"
     },
     {
-      "ticker": "ALTTUp_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 76,
-      "isin": "IT0005507857",
-      "currencyCode": "EUR",
-      "name": "Tatatu",
-      "shortName": "ALTTU",
-      "maxOpenQuantity": 137.0,
-      "extendedHours": false,
-      "addedOn": "2022-10-20T16:17:08.000+03:00",
-      "exchangeName": "Euronext Paris"
-    },
-    {
       "ticker": "XTZSd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -47568,6 +47854,19 @@
       "extendedHours": false,
       "addedOn": "2025-02-13T12:58:22.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "ALTTUp_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 76,
+      "isin": "IT0005507857",
+      "currencyCode": "EUR",
+      "name": "Tatatu",
+      "shortName": "ALTTU",
+      "maxOpenQuantity": 137.0,
+      "extendedHours": false,
+      "addedOn": "2022-10-20T16:17:08.000+03:00",
+      "exchangeName": "Euronext Paris"
     },
     {
       "ticker": "XMTWd_EQ",
@@ -47765,19 +48064,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "9GAGd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "JE00B24DMD55",
-      "currencyCode": "EUR",
-      "name": "WisdomTree Energy Longer Dated",
-      "shortName": "9GAG",
-      "maxOpenQuantity": 154204.0,
-      "extendedHours": false,
-      "addedOn": "2023-10-04T11:41:22.000+03:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "LITUm_EQ",
       "type": "ETF",
       "workingScheduleId": 75,
@@ -47789,6 +48075,19 @@
       "extendedHours": false,
       "addedOn": "2022-03-17T16:33:02.000+02:00",
       "exchangeName": "Borsa Italiana"
+    },
+    {
+      "ticker": "9GAGd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "JE00B24DMD55",
+      "currencyCode": "EUR",
+      "name": "WisdomTree Energy Longer Dated",
+      "shortName": "9GAG",
+      "maxOpenQuantity": 154204.0,
+      "extendedHours": false,
+      "addedOn": "2023-10-04T11:41:22.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "ERAp_EQ",
@@ -49559,6 +49858,19 @@
       "exchangeName": "Gettex"
     },
     {
+      "ticker": "BKYe1_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 74,
+      "isin": "AU000000BKY0",
+      "currencyCode": "EUR",
+      "name": "Berkeley Energia",
+      "shortName": "BKY",
+      "maxOpenQuantity": 1092896.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:00.000+02:00",
+      "exchangeName": "Bolsa de Madrid"
+    },
+    {
       "ticker": "DML2d_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -49780,19 +50092,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "BNB_BE_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 72,
-      "isin": "BE0003008019",
-      "currencyCode": "EUR",
-      "name": "Banque Nationale de Belgique",
-      "shortName": "BNB",
-      "maxOpenQuantity": 2.0,
-      "extendedHours": false,
-      "addedOn": "2021-05-03T12:50:16.000+03:00",
-      "exchangeName": "Euronext Brussels"
-    },
-    {
       "ticker": "PACd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -49804,6 +50103,19 @@
       "extendedHours": false,
       "addedOn": "2026-01-14T15:47:31.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "BNB_BE_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 72,
+      "isin": "BE0003008019",
+      "currencyCode": "EUR",
+      "name": "Banque Nationale de Belgique",
+      "shortName": "BNB",
+      "maxOpenQuantity": 2.0,
+      "extendedHours": false,
+      "addedOn": "2021-05-03T12:50:16.000+03:00",
+      "exchangeName": "Euronext Brussels"
     },
     {
       "ticker": "JREGd_EQ",
@@ -50248,6 +50560,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "FGZKd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000TGK2UK9",
+      "currencyCode": "EUR",
+      "name": "UBS Global Equity Income Plus (Dist)",
+      "shortName": "FGZK",
+      "maxOpenQuantity": 585549.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:17.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "8PSAd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -50505,6 +50830,19 @@
       "maxOpenQuantity": 1070435.0,
       "extendedHours": false,
       "addedOn": "2026-12-10T15:52:17.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "YLDUd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000N0LED67",
+      "currencyCode": "EUR",
+      "name": "Amundi S&P US High Dividend Yield (Dist)",
+      "shortName": "YLDU",
+      "maxOpenQuantity": 1074460.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:02.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -50947,6 +51285,19 @@
       "maxOpenQuantity": 854302.0,
       "extendedHours": false,
       "addedOn": "2024-06-20T15:51:14.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "EYBAd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000BC7K6I4",
+      "currencyCode": "EUR",
+      "name": "iShares European High Yield Corp Bond Active (Acc)",
+      "shortName": "EYBA",
+      "maxOpenQuantity": 981740.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:11.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -53030,19 +53381,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "DVDUd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "IE000HSER094",
-      "currencyCode": "EUR",
-      "name": "Franklin US Dividend Tilt (Acc)",
-      "shortName": "DVDU",
-      "maxOpenQuantity": 166251.0,
-      "extendedHours": false,
-      "addedOn": "2026-11-11T16:08:19.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "BCFCd_EQ",
       "type": "ETF",
       "workingScheduleId": 166,
@@ -53053,6 +53391,19 @@
       "maxOpenQuantity": 38730.0,
       "extendedHours": false,
       "addedOn": "2026-01-14T14:13:00.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "DVDUd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000HSER094",
+      "currencyCode": "EUR",
+      "name": "Franklin US Dividend Tilt (Acc)",
+      "shortName": "DVDU",
+      "maxOpenQuantity": 166251.0,
+      "extendedHours": false,
+      "addedOn": "2026-11-11T16:08:19.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -53784,19 +54135,6 @@
       "exchangeName": "Gettex"
     },
     {
-      "ticker": "ETDDd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "FR0012739431",
-      "currencyCode": "EUR",
-      "name": "BNP Paribas Easy EURO STOXX 50 (Acc)",
-      "shortName": "ETDD",
-      "maxOpenQuantity": 219260.0,
-      "extendedHours": false,
-      "addedOn": "2026-01-14T15:47:39.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "CVSd_EQ",
       "type": "STOCK",
       "workingScheduleId": 54,
@@ -53807,6 +54145,19 @@
       "maxOpenQuantity": 9.0,
       "extendedHours": false,
       "addedOn": "2024-06-26T15:40:05.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "ETDDd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "FR0012739431",
+      "currencyCode": "EUR",
+      "name": "BNP Paribas Easy EURO STOXX 50 (Acc)",
+      "shortName": "ETDD",
+      "maxOpenQuantity": 219260.0,
+      "extendedHours": false,
+      "addedOn": "2026-01-14T15:47:39.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -55331,19 +55682,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "LUNA_AT_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 73,
-      "isin": "DK0061804697",
-      "currencyCode": "EUR",
-      "name": "H Lundbeck (Class A)",
-      "shortName": "LUNA",
-      "maxOpenQuantity": 111.0,
-      "extendedHours": false,
-      "addedOn": "2026-06-03T14:13:32.000+03:00",
-      "exchangeName": "Wiener Börse"
-    },
-    {
       "ticker": "BCYd_EQ",
       "type": "STOCK",
       "workingScheduleId": 54,
@@ -55355,6 +55693,19 @@
       "extendedHours": false,
       "addedOn": "2024-12-31T14:45:44.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "LUNA_AT_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 73,
+      "isin": "DK0061804697",
+      "currencyCode": "EUR",
+      "name": "H Lundbeck (Class A)",
+      "shortName": "LUNA",
+      "maxOpenQuantity": 111.0,
+      "extendedHours": false,
+      "addedOn": "2026-06-03T14:13:32.000+03:00",
+      "exchangeName": "Wiener Börse"
     },
     {
       "ticker": "8ZId_EQ",
@@ -58243,19 +58594,6 @@
       "exchangeName": "Euronext Paris"
     },
     {
-      "ticker": "ZPRUd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "IE00BSPLC520",
-      "currencyCode": "EUR",
-      "name": "State Street SPDR MSCI USA Value (Acc)",
-      "shortName": "ZPRU",
-      "maxOpenQuantity": 60750.0,
-      "extendedHours": false,
-      "addedOn": "2023-06-21T16:25:05.000+03:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "MMBp_EQ",
       "type": "STOCK",
       "workingScheduleId": 76,
@@ -58267,6 +58605,19 @@
       "extendedHours": false,
       "addedOn": "2020-10-08T16:19:26.000+03:00",
       "exchangeName": "Euronext Paris"
+    },
+    {
+      "ticker": "ZPRUd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE00BSPLC520",
+      "currencyCode": "EUR",
+      "name": "State Street SPDR MSCI USA Value (Acc)",
+      "shortName": "ZPRU",
+      "maxOpenQuantity": 60750.0,
+      "extendedHours": false,
+      "addedOn": "2023-06-21T16:25:05.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "CEBVd_EQ",
@@ -58825,6 +59176,19 @@
       "maxOpenQuantity": 937610.0,
       "extendedHours": false,
       "addedOn": "2024-07-03T12:49:42.000+03:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "QRGEd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000M07S996",
+      "currencyCode": "EUR",
+      "name": "Columbia Threadneedle QR Series Global Equity Active (Acc)",
+      "shortName": "QRGE",
+      "maxOpenQuantity": 498008.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:03.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -59621,19 +59985,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "WEBHd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "IE000FSN19U2",
-      "currencyCode": "EUR",
-      "name": "Amundi Core MSCI USA (Acc)",
-      "shortName": "WEBH",
-      "maxOpenQuantity": 111201.0,
-      "extendedHours": false,
-      "addedOn": "2025-01-17T13:09:53.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "9AXd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -59645,6 +59996,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-17T18:29:01.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "WEBHd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000FSN19U2",
+      "currencyCode": "EUR",
+      "name": "Amundi Core MSCI USA (Acc)",
+      "shortName": "WEBH",
+      "maxOpenQuantity": 111201.0,
+      "extendedHours": false,
+      "addedOn": "2025-01-17T13:09:53.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "ALAFYp_EQ",
@@ -64795,19 +65159,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "SEUAd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "IE000IUNJSL2",
-      "currencyCode": "EUR",
-      "name": "SPDR Bloomberg 0-3 Year Euro Corporate Bond (Acc)",
-      "shortName": "SEUA",
-      "maxOpenQuantity": 395527.0,
-      "extendedHours": false,
-      "addedOn": "2026-01-14T17:34:07.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "SEG1d_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -64819,6 +65170,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-18T18:42:28.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "SEUAd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000IUNJSL2",
+      "currencyCode": "EUR",
+      "name": "SPDR Bloomberg 0-3 Year Euro Corporate Bond (Acc)",
+      "shortName": "SEUA",
+      "maxOpenQuantity": 395527.0,
+      "extendedHours": false,
+      "addedOn": "2026-01-14T17:34:07.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "ORPp_EQ",
@@ -66576,6 +66940,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "EU03d_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000LJ2O0V5",
+      "currencyCode": "EUR",
+      "name": "iShares EUR Govt Bond 0-3 month (Dist)",
+      "shortName": "EU03",
+      "maxOpenQuantity": 983748.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:11.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "MAPe_EQ",
       "type": "STOCK",
       "workingScheduleId": 74,
@@ -67393,6 +67770,19 @@
       "extendedHours": false,
       "addedOn": "2026-09-21T19:07:35.000+03:00",
       "exchangeName": "Gettex"
+    },
+    {
+      "ticker": "TOO1d_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3269544030",
+      "currencyCode": "EUR",
+      "name": "Torogroso (Acc)",
+      "shortName": "TOO1",
+      "maxOpenQuantity": 63175.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:17.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "TFIp_EQ",
@@ -68734,6 +69124,19 @@
       "exchangeName": "Bolsa de Madrid"
     },
     {
+      "ticker": "ITAYd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "XS3583398758",
+      "currencyCode": "EUR",
+      "name": "IncomeShares Aerospace & Defense ITA Options (Dist)",
+      "shortName": "ITAY",
+      "maxOpenQuantity": 534931.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:07.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "FANd_EQ",
       "type": "STOCK",
       "workingScheduleId": 172,
@@ -69628,6 +70031,19 @@
       "maxOpenQuantity": 69.0,
       "extendedHours": false,
       "addedOn": "2024-12-31T14:45:39.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
+      "ticker": "EQAWd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000SUZX5N6",
+      "currencyCode": "EUR",
+      "name": "Amundi World Equity Enhanced Active (Acc)",
+      "shortName": "EQAW",
+      "maxOpenQuantity": 589484.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:02.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -71438,6 +71854,19 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
+      "ticker": "EAGGd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000C9KZ7X1",
+      "currencyCode": "EUR",
+      "name": "Franklin Euro Aggregate Bond (Acc)",
+      "shortName": "EAGG",
+      "maxOpenQuantity": 493072.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:05.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
+    },
+    {
       "ticker": "FEMEm_EQ",
       "type": "ETF",
       "workingScheduleId": 75,
@@ -72878,19 +73307,6 @@
       "maxOpenQuantity": 404138.0,
       "extendedHours": false,
       "addedOn": "2026-10-15T18:23:10.000+03:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
-      "ticker": "EGREd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "LU2244387887",
-      "currencyCode": "EUR",
-      "name": "BNP Paribas Easy Growth Europe (Acc)",
-      "shortName": "EGRE",
-      "maxOpenQuantity": 377312.0,
-      "extendedHours": false,
-      "addedOn": "2026-01-14T15:47:44.000+02:00",
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
@@ -76924,19 +77340,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "FIIp_EQ",
-      "type": "STOCK",
-      "workingScheduleId": 76,
-      "isin": "FR0000050353",
-      "currencyCode": "EUR",
-      "name": "LISI",
-      "shortName": "FII",
-      "maxOpenQuantity": 1403.0,
-      "extendedHours": false,
-      "addedOn": "2023-07-26T09:59:27.000+03:00",
-      "exchangeName": "Euronext Paris"
-    },
-    {
       "ticker": "COR_PT_EQ",
       "type": "STOCK",
       "workingScheduleId": 135,
@@ -76948,6 +77351,19 @@
       "extendedHours": false,
       "addedOn": "2022-10-28T12:32:12.000+03:00",
       "exchangeName": "Euronext Lisbon"
+    },
+    {
+      "ticker": "FIIp_EQ",
+      "type": "STOCK",
+      "workingScheduleId": 76,
+      "isin": "FR0000050353",
+      "currencyCode": "EUR",
+      "name": "LISI",
+      "shortName": "FII",
+      "maxOpenQuantity": 1403.0,
+      "extendedHours": false,
+      "addedOn": "2023-07-26T09:59:27.000+03:00",
+      "exchangeName": "Euronext Paris"
     },
     {
       "ticker": "VODId_EQ",
@@ -77236,19 +77652,6 @@
       "exchangeName": "Euronext Paris"
     },
     {
-      "ticker": "NGL3m_EQ",
-      "type": "ETF",
-      "workingScheduleId": 75,
-      "isin": "XS3299458714",
-      "currencyCode": "EUR",
-      "name": "Leverage Shares 3x Long Natural Gas (Acc)",
-      "shortName": "NGL3",
-      "maxOpenQuantity": 1052189.0,
-      "extendedHours": false,
-      "addedOn": "2026-05-07T17:08:15.000+03:00",
-      "exchangeName": "Borsa Italiana"
-    },
-    {
       "ticker": "ALDMSp_EQ",
       "type": "STOCK",
       "workingScheduleId": 76,
@@ -77260,6 +77663,19 @@
       "extendedHours": false,
       "addedOn": "2022-03-07T09:45:05.000+02:00",
       "exchangeName": "Euronext Paris"
+    },
+    {
+      "ticker": "NGL3m_EQ",
+      "type": "ETF",
+      "workingScheduleId": 75,
+      "isin": "XS3299458714",
+      "currencyCode": "EUR",
+      "name": "Leverage Shares 3x Long Natural Gas (Acc)",
+      "shortName": "NGL3",
+      "maxOpenQuantity": 1052189.0,
+      "extendedHours": false,
+      "addedOn": "2026-05-07T17:08:15.000+03:00",
+      "exchangeName": "Borsa Italiana"
     },
     {
       "ticker": "DXSEd_EQ",
@@ -78248,6 +78664,19 @@
       "extendedHours": false,
       "addedOn": "2021-03-26T18:44:32.000+02:00",
       "exchangeName": "Euronext Brussels"
+    },
+    {
+      "ticker": "MNRGd_EQ",
+      "type": "ETF",
+      "workingScheduleId": 166,
+      "isin": "IE000J4HQ8L0",
+      "currencyCode": "EUR",
+      "name": "Morgan Stanley Future of Energy (Acc)",
+      "shortName": "MNRG",
+      "maxOpenQuantity": 562177.0,
+      "extendedHours": false,
+      "addedOn": "2026-12-16T17:56:15.000+02:00",
+      "exchangeName": "Deutsche Börse Xetra"
     },
     {
       "ticker": "AMp_EQ",
