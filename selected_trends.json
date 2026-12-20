@@ -557,6 +557,12 @@
       "symbol": "LOG.MC",
       "added": "2026-12-20",
       "price": 39.76
+    },
+    {
+      "name": "LLY (Eli Lilly & Co)",
+      "symbol": "LLY",
+      "added": "2026-12-20",
+      "price": 1315.0
     }
   ]
 }
