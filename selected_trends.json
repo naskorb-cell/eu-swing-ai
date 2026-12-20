@@ -545,6 +545,12 @@
       "symbol": "XDWH.DE",
       "added": "2026-12-01",
       "price": 61.78
+    },
+    {
+      "name": "ZFIN (Zurich Insurance)",
+      "symbol": "ZURN.SW",
+      "added": "2026-12-20",
+      "price": 673.0
     }
   ]
 }
