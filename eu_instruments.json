@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21 10:08:17",
-  "total": 6124,
+  "fetched_at": "2026-12-22 09:52:23",
+  "total": 6123,
   "instruments": [
     {
       "ticker": "ZGYd_EQ",
@@ -993,7 +993,7 @@
     {
       "ticker": "KIN2d_EQ",
       "type": "STOCK",
-      "workingScheduleId": 54,
+      "workingScheduleId": 172,
       "isin": "CA4969024047",
       "currencyCode": "EUR",
       "name": "Kinross Gold",
@@ -1001,7 +1001,7 @@
       "maxOpenQuantity": 164.0,
       "extendedHours": false,
       "addedOn": "2024-12-31T14:45:49.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
+      "exchangeName": "Gettex"
     },
     {
       "ticker": "JAGAd_EQ",
@@ -9040,7 +9040,7 @@
     {
       "ticker": "KMYd_EQ",
       "type": "STOCK",
-      "workingScheduleId": 54,
+      "workingScheduleId": 172,
       "isin": "US4943681035",
       "currencyCode": "EUR",
       "name": "Kimberly-Clark",
@@ -9048,7 +9048,7 @@
       "maxOpenQuantity": 16.0,
       "extendedHours": false,
       "addedOn": "2024-06-26T15:40:06.000+03:00",
-      "exchangeName": "Deutsche Börse Xetra"
+      "exchangeName": "Gettex"
     },
     {
       "ticker": "SHYBd_EQ",
@@ -31104,7 +31104,7 @@
       "workingScheduleId": 166,
       "isin": "IE000TMA3NX9",
       "currencyCode": "EUR",
-      "name": "HSBC MSCI CHINA ROBOTICS (Acc)",
+      "name": "HSBC MSCI China Robotics (Acc)",
       "shortName": "BOTS",
       "maxOpenQuantity": 1027327.0,
       "extendedHours": false,
@@ -32857,11 +32857,11 @@
       "ticker": "OHLe_EQ",
       "type": "STOCK",
       "workingScheduleId": 74,
-      "isin": "ES0142090317",
+      "isin": "ES0142090077",
       "currencyCode": "EUR",
       "name": "Obrascon Huarte Lain",
       "shortName": "OHLA",
-      "maxOpenQuantity": 301986.0,
+      "maxOpenQuantity": 30198.0,
       "extendedHours": false,
       "addedOn": "2021-07-01T15:52:45.000+03:00",
       "exchangeName": "Bolsa de Madrid"
@@ -37185,7 +37185,7 @@
     {
       "ticker": "IPABd_EQ",
       "type": "ETF",
-      "workingScheduleId": 166,
+      "workingScheduleId": 172,
       "isin": "IE000SE6KPV2",
       "currencyCode": "EUR",
       "name": "iShares EUR Corp Bond ESG Paris-Aligned Climate (Acc)",
@@ -37193,7 +37193,7 @@
       "maxOpenQuantity": 760519.0,
       "extendedHours": false,
       "addedOn": "2023-11-16T09:47:34.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
+      "exchangeName": "Gettex"
     },
     {
       "ticker": "JPXd_EQ",
@@ -42864,19 +42864,6 @@
       "exchangeName": "Deutsche Börse Xetra"
     },
     {
-      "ticker": "RDANd_EQ",
-      "type": "ETF",
-      "workingScheduleId": 166,
-      "isin": "DE000A3GVKY4",
-      "currencyCode": "EUR",
-      "name": "Bitwise Physical Cardano",
-      "shortName": "RDAN",
-      "maxOpenQuantity": 4446307.0,
-      "extendedHours": false,
-      "addedOn": "2022-02-21T10:57:39.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
-    },
-    {
       "ticker": "LOILm_EQ",
       "type": "ETF",
       "workingScheduleId": 75,
@@ -46714,7 +46701,7 @@
     {
       "ticker": "185d_EQ",
       "type": "STOCK",
-      "workingScheduleId": 54,
+      "workingScheduleId": 172,
       "isin": "US0138721065",
       "currencyCode": "EUR",
       "name": "Alcoa",
@@ -46722,7 +46709,7 @@
       "maxOpenQuantity": 39.0,
       "extendedHours": false,
       "addedOn": "2024-12-31T14:45:49.000+02:00",
-      "exchangeName": "Deutsche Börse Xetra"
+      "exchangeName": "Gettex"
     },
     {
       "ticker": "LUN_AT_EQ",
@@ -59091,11 +59078,11 @@
       "ticker": "EZEe_EQ",
       "type": "STOCK",
       "workingScheduleId": 74,
-      "isin": "ES0172708234",
+      "isin": "ES0172708598",
       "currencyCode": "EUR",
       "name": "Grupo Ezentis",
       "shortName": "EZE",
-      "maxOpenQuantity": 140770.0,
+      "maxOpenQuantity": 1407.0,
       "extendedHours": false,
       "addedOn": "2020-10-08T17:11:22.000+03:00",
       "exchangeName": "Bolsa de Madrid"
