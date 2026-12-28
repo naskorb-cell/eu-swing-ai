@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 09:51:17",
+  "fetched_at": "2026-12-28 10:54:01",
   "total": 6117,
   "instruments": [
     {
@@ -19729,7 +19729,7 @@
       "workingScheduleId": 172,
       "isin": "CA11284G1081",
       "currencyCode": "EUR",
-      "name": "Brookfield Renewable",
+      "name": "Brookfield Renewable Partners",
       "shortName": "D09",
       "maxOpenQuantity": 21.0,
       "extendedHours": false,
@@ -46897,11 +46897,11 @@
       "ticker": "ALHPIp_EQ",
       "type": "STOCK",
       "workingScheduleId": 76,
-      "isin": "FR0014010QE1",
+      "isin": "FR001401ATE9",
       "currencyCode": "EUR",
       "name": "Hopium",
       "shortName": "ALHPI",
-      "maxOpenQuantity": 309524.0,
+      "maxOpenQuantity": 3095.0,
       "extendedHours": false,
       "addedOn": "2022-01-21T15:43:55.000+02:00",
       "exchangeName": "Euronext Paris"
