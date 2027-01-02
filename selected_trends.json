@@ -623,6 +623,12 @@
       "symbol": "ISPY.MI",
       "added": "2027-01-02",
       "price": 62.71
+    },
+    {
+      "name": "WELS (Amundi S&P World Health Care Screened (Acc))",
+      "symbol": "WELS.DE",
+      "added": "2027-01-02",
+      "price": 14.012
     }
   ]
 }
