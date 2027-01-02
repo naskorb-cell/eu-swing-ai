@@ -605,6 +605,12 @@
       "symbol": "BRK-B",
       "added": "2027-01-02",
       "price": 587.01
+    },
+    {
+      "name": "RHO (Roche)",
+      "symbol": "RO.SW",
+      "added": "2027-01-02",
+      "price": 417.0
     }
   ]
 }
