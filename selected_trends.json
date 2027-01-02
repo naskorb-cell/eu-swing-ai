@@ -593,6 +593,12 @@
       "symbol": "SCR.PA",
       "added": "2027-01-02",
       "price": 39.26
+    },
+    {
+      "name": "AMG (Amgen)",
+      "symbol": "AMGN",
+      "added": "2027-01-02",
+      "price": 470.33
     }
   ]
 }
