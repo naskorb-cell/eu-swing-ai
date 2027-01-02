@@ -599,6 +599,12 @@
       "symbol": "AMGN",
       "added": "2027-01-02",
       "price": 470.33
+    },
+    {
+      "name": "BRYN (Berkshire Hathaway (Class B))",
+      "symbol": "BRK-B",
+      "added": "2027-01-02",
+      "price": 587.01
     }
   ]
 }
