@@ -581,6 +581,12 @@
       "symbol": "HNR1.DE",
       "added": "2027-01-02",
       "price": 300.8
+    },
+    {
+      "name": "M4I (Mastercard)",
+      "symbol": "MA",
+      "added": "2027-01-02",
+      "price": 663.6
     }
   ]
 }
