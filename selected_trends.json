@@ -569,6 +569,12 @@
       "symbol": "SOP.PA",
       "added": "2027-01-02",
       "price": 207.0
+    },
+    {
+      "name": "EWL (Edwards Lifesciences)",
+      "symbol": "EW",
+      "added": "2027-01-02",
+      "price": 103.63
     }
   ]
 }
