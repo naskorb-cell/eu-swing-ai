@@ -617,6 +617,12 @@
       "symbol": "SW.PA",
       "added": "2027-01-02",
       "price": 62.2
+    },
+    {
+      "name": "ISPY (L&G Cyber Security (Acc))",
+      "symbol": "ISPY.MI",
+      "added": "2027-01-02",
+      "price": 62.71
     }
   ]
 }
