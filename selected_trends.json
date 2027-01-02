@@ -575,6 +575,12 @@
       "symbol": "EW",
       "added": "2027-01-02",
       "price": 103.63
+    },
+    {
+      "name": "HNR1 (Hannover Rueck)",
+      "symbol": "HNR1.DE",
+      "added": "2027-01-02",
+      "price": 300.8
     }
   ]
 }
