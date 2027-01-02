@@ -611,6 +611,12 @@
       "symbol": "RO.SW",
       "added": "2027-01-02",
       "price": 417.0
+    },
+    {
+      "name": "SW (Sodexo)",
+      "symbol": "SW.PA",
+      "added": "2027-01-02",
+      "price": 62.2
     }
   ]
 }
