@@ -563,6 +563,12 @@
       "symbol": "LLY",
       "added": "2026-12-20",
       "price": 1315.0
+    },
+    {
+      "name": "SOP (Sopra Steria)",
+      "symbol": "SOP.PA",
+      "added": "2027-01-02",
+      "price": 207.0
     }
   ]
 }
