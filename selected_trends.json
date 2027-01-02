@@ -587,6 +587,12 @@
       "symbol": "MA",
       "added": "2027-01-02",
       "price": 663.6
+    },
+    {
+      "name": "SCR (SCOR)",
+      "symbol": "SCR.PA",
+      "added": "2027-01-02",
+      "price": 39.26
     }
   ]
 }
